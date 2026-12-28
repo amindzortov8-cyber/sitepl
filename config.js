@@ -1,7 +1,5 @@
-// Публичные параметры Supabase. Publishable key можно размещать во фронтенде.
-// Никогда не вставляйте сюда sb_secret_... или service_role key.
+// Публичные параметры Supabase
 window.APP_CONFIG = {
-  SUPABASE_URL: "https://xsnwkyyksyfrkimajcyn.supabase.co",
-  // Publishable key (это значение не является секретом)
-  SUPABASE_ANON_KEY: "sb_publishable_6WAh_64swXtyxfGezMC5Zg_FhNHQwxp"
+  SUPABASE_URL: "https://rxxlriijbhlosonecxxg.supabase.co",
+  SUPABASE_ANON_KEY: "sb_publishable_Htl-ZpFC-PLnpzdL5u36aA_QGuIkZXc"
 };
